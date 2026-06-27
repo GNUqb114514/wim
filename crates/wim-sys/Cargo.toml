@@ -1,0 +1,8 @@
+[package]
+name = "wim-sys"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+wim-core = { path = "../wim-core" }
