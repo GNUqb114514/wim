@@ -22,7 +22,7 @@ use crate::config::{ConfigLoader, WimConfig};
 use crate::context::Context;
 use crate::key::{KeyCode, KeyEvent};
 use crate::pipeline::Pipeline;
-use crate::schema::{BUILTIN_ECHO_ID, Schema};
+use crate::schema::BUILTIN_ECHO_ID;
 use crate::session::{Session, SessionStatus};
 
 /// The result of processing a single [`KeyEvent`] through the engine.
