@@ -1,0 +1,16 @@
+[meta]
+schema_id = "pinyin"
+name = "拼音输入"
+version = "0.1.0"
+
+[engine]
+processors = ["ascii_composer", "key_binder"]
+segmentors = ["pinyin_segmentor"]
+translators = ["pinyin_translator"]
+
+[switches]
+ascii_mode = { options = ["中文", "西文"], reset = 0 }
+
+[translator.pinyin_translator]
+dict = "pinyin.dict.toml"
+initial_quality = 1.0

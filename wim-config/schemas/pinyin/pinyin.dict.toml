@@ -1,0 +1,349 @@
+[[entry]]
+code = "ni"
+text = "你"
+weight = 100.0
+
+[[entry]]
+code = "ni"
+text = "尼"
+weight = 80.0
+
+[[entry]]
+code = "ni"
+text = "妮"
+weight = 60.0
+
+[[entry]]
+code = "ni"
+text = "拟"
+weight = 50.0
+
+[[entry]]
+code = "hao"
+text = "好"
+weight = 100.0
+
+[[entry]]
+code = "hao"
+text = "号"
+weight = 80.0
+
+[[entry]]
+code = "hao"
+text = "浩"
+weight = 60.0
+
+[[entry]]
+code = "da"
+text = "大"
+weight = 100.0
+
+[[entry]]
+code = "da"
+text = "打"
+weight = 80.0
+
+[[entry]]
+code = "da"
+text = "达"
+weight = 70.0
+
+[[entry]]
+code = "jia"
+text = "家"
+weight = 100.0
+
+[[entry]]
+code = "jia"
+text = "加"
+weight = 80.0
+
+[[entry]]
+code = "jia"
+text = "佳"
+weight = 70.0
+
+[[entry]]
+code = "xue"
+text = "学"
+weight = 100.0
+
+[[entry]]
+code = "xue"
+text = "雪"
+weight = 80.0
+
+[[entry]]
+code = "xue"
+text = "血"
+weight = 60.0
+
+[[entry]]
+code = "shi"
+text = "是"
+weight = 100.0
+
+[[entry]]
+code = "shi"
+text = "时"
+weight = 90.0
+
+[[entry]]
+code = "shi"
+text = "事"
+weight = 85.0
+
+[[entry]]
+code = "shi"
+text = "十"
+weight = 80.0
+
+[[entry]]
+code = "shi"
+text = "市"
+weight = 75.0
+
+[[entry]]
+code = "wo"
+text = "我"
+weight = 100.0
+
+[[entry]]
+code = "wo"
+text = "窝"
+weight = 60.0
+
+[[entry]]
+code = "de"
+text = "的"
+weight = 100.0
+
+[[entry]]
+code = "de"
+text = "得"
+weight = 80.0
+
+[[entry]]
+code = "le"
+text = "了"
+weight = 100.0
+
+[[entry]]
+code = "le"
+text = "乐"
+weight = 60.0
+
+[[entry]]
+code = "bu"
+text = "不"
+weight = 100.0
+
+[[entry]]
+code = "bu"
+text = "部"
+weight = 80.0
+
+[[entry]]
+code = "bu"
+text = "步"
+weight = 70.0
+
+[[entry]]
+code = "zai"
+text = "在"
+weight = 100.0
+
+[[entry]]
+code = "zai"
+text = "再"
+weight = 80.0
+
+[[entry]]
+code = "zai"
+text = "载"
+weight = 60.0
+
+[[entry]]
+code = "you"
+text = "有"
+weight = 100.0
+
+[[entry]]
+code = "you"
+text = "又"
+weight = 80.0
+
+[[entry]]
+code = "you"
+text = "由"
+weight = 70.0
+
+[[entry]]
+code = "ren"
+text = "人"
+weight = 100.0
+
+[[entry]]
+code = "ren"
+text = "任"
+weight = 80.0
+
+[[entry]]
+code = "zhe"
+text = "这"
+weight = 100.0
+
+[[entry]]
+code = "zhe"
+text = "者"
+weight = 70.0
+
+[[entry]]
+code = "yi"
+text = "一"
+weight = 100.0
+
+[[entry]]
+code = "yi"
+text = "以"
+weight = 80.0
+
+[[entry]]
+code = "yi"
+text = "已"
+weight = 70.0
+
+[[entry]]
+code = "ta"
+text = "他"
+weight = 100.0
+
+[[entry]]
+code = "ta"
+text = "她"
+weight = 90.0
+
+[[entry]]
+code = "ta"
+text = "它"
+weight = 85.0
+
+[[entry]]
+code = "men"
+text = "们"
+weight = 100.0
+
+[[entry]]
+code = "mai"
+text = "买"
+weight = 100.0
+
+[[entry]]
+code = "mai"
+text = "卖"
+weight = 90.0
+
+[[entry]]
+code = "mai"
+text = "迈"
+weight = 70.0
+
+[[entry]]
+code = "fei"
+text = "飞"
+weight = 100.0
+
+[[entry]]
+code = "fei"
+text = "非"
+weight = 80.0
+
+[[entry]]
+code = "fei"
+text = "费"
+weight = 75.0
+
+[[entry]]
+code = "chang"
+text = "长"
+weight = 100.0
+
+[[entry]]
+code = "chang"
+text = "常"
+weight = 95.0
+
+[[entry]]
+code = "chang"
+text = "场"
+weight = 90.0
+
+[[entry]]
+code = "chang"
+text = "唱"
+weight = 85.0
+
+[[entry]]
+code = "zhong"
+text = "中"
+weight = 100.0
+
+[[entry]]
+code = "zhong"
+text = "种"
+weight = 85.0
+
+[[entry]]
+code = "zhong"
+text = "重"
+weight = 80.0
+
+[[entry]]
+code = "guo"
+text = "国"
+weight = 100.0
+
+[[entry]]
+code = "guo"
+text = "过"
+weight = 90.0
+
+[[entry]]
+code = "guo"
+text = "果"
+weight = 80.0
+
+[[entry]]
+code = "lai"
+text = "来"
+weight = 100.0
+
+[[entry]]
+code = "lai"
+text = "赖"
+weight = 60.0
+
+[[entry]]
+code = "shang"
+text = "上"
+weight = 100.0
+
+[[entry]]
+code = "shang"
+text = "伤"
+weight = 70.0
+
+[[entry]]
+code = "xia"
+text = "下"
+weight = 100.0
+
+[[entry]]
+code = "xia"
+text = "夏"
+weight = 80.0
+
+[[entry]]
+code = "xia"
+text = "吓"
+weight = 60.0
