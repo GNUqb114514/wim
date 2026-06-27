@@ -1,0 +1,12 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/wim-core",
+    "crates/wim-sys",
+    "crates/wim-cli",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
